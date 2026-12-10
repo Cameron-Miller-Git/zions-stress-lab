@@ -97,6 +97,4 @@ The workflow implements public-data development testing, comparisons to alternat
 - `datasets.py` loads snapshots and maps UBPR concept IDs to labels.
 - `scripts/refresh_ubpr.py` rebuilds the bundled snapshot from the public FFIEC report service with Python and curl.
 
-## Presentation walkthrough
 
-Start with the Zions UBPR history and show CSV upload. Walk through trend, seasonality, lag correlations, and the stationarity verdict. Compare the univariate holdout models from a common forecast origin. In Macroeconomic Regression, show the Federal Reserve unemployment paths, the reserved holdout results, and the scenario projections by model. Finish with the source identifiers and a quick tour of the UI and model modules.
