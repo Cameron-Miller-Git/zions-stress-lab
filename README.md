@@ -2,26 +2,49 @@
 
 A Core Track Streamlit app that forecasts Zions Bancorporation, N.A. performance ratios and compares the bank’s modeled response under the Federal Reserve’s final 2026 domestic supervisory scenarios.
 
-## Run locally
+## Download and run on Windows
 
-Use Python 3.12.
+Install [Git for Windows](https://git-scm.com/install/windows) and [Python 3.12](https://www.python.org/downloads/release/python-31210/). Open a new **Command Prompt** from any folder and run each command separately. The clone downloads the public app into your Windows user folder.
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-streamlit run streamlit_app.py
+```bat
+git clone --single-branch --branch main https://github.com/Cameron-Miller-Git/zions-stress-lab.git "%USERPROFILE%\zions-stress-lab"
 ```
 
-On Windows, open Command Prompt in the folder containing `streamlit_app.py`. Run each command separately.
+If you already cloned the app into that folder, start here:
+
+```bat
+cd /d "%USERPROFILE%\zions-stress-lab"
+```
 
 ```bat
 py -3.12 -m venv .venv
+```
+
+```bat
 .venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+```bat
 .venv\Scripts\python.exe -m streamlit run streamlit_app.py
 ```
 
-Open [the local app](http://localhost:8501). For Streamlit Community Cloud, select this GitHub repository and branch, set `streamlit_app.py` as the entry point, and choose Python 3.12. The app uses bundled data.
+Keep Command Prompt open and visit [the local app](http://localhost:8501).
+
+For a ZIP download, [download the public app](https://github.com/Cameron-Miller-Git/zions-stress-lab/archive/refs/heads/main.zip) and extract it. In File Explorer, open the folder containing `streamlit_app.py`, type `cmd` in the address bar, and press Enter. Continue with the Python environment command above.
+
+## Run on macOS or Linux
+
+With Git and Python 3.12 installed, run:
+
+```bash
+git clone --single-branch --branch main https://github.com/Cameron-Miller-Git/zions-stress-lab.git
+cd zions-stress-lab
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m streamlit run streamlit_app.py
+```
+
+Open [the local app](http://localhost:8501). For Streamlit Community Cloud, choose this repository, the `main` branch, the `streamlit_app.py` entry point, and Python 3.12. The app uses bundled data.
 
 ## Data
 
